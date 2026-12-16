@@ -1,11 +1,11 @@
 [submodule "binutils"]
 	path = binutils
 	url = ../riscv-binutils-gdb
-	branch = nuclei/binutils-2_44
+	branch = sgr/binutils-2_44
 [submodule "gcc"]
 	path = gcc
 	url = ../riscv-gcc
-	branch = nuclei/gcc14.x
+	branch = sgr/gcc14.x
 [submodule "glibc"]
 	path = glibc
 	url = ../riscv-glibc
