@@ -1,11 +1,11 @@
 [submodule "binutils"]
 	path = binutils
 	url = ../riscv-binutils-gdb
-	branch = nuclei/binutils-2_44
+	branch = feat/implement-xnice-extension-for-fp
 [submodule "gcc"]
 	path = gcc
 	url = ../riscv-gcc
-	branch = nuclei/gcc14.x
+	branch = feat/implement-xnice-extension-for-fp
 [submodule "glibc"]
 	path = glibc
 	url = ../riscv-glibc
